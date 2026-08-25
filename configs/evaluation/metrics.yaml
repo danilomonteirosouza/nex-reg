@@ -1,0 +1,12 @@
+primary: remaining_disagreement
+lower_is_better: true
+normalization: depth_0_equals_100_percent
+secondary: [realized_regions, runtime_s, peak_rss_mb, partition_stability, synthetic_region_recovery]
+partition_stability:
+  metric: adjusted_rand_index
+  resample_fraction: 0.80
+  comparison_set: held_out_anchor
+synthetic_region_recovery:
+  primary_metric: adjusted_rand_index
+  secondary_metric: normalized_mutual_info
+  evaluation_set: held_out

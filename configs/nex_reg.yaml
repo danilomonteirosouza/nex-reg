@@ -1,0 +1,10 @@
+name: NEX-REG
+expansion: Nonlinear Explanatory Regimes
+formulation: Mumford-Shah/Potts-inspired empirical variational regionalization
+representation: kernelized multiphase level sets
+lambda_boundary: 0.01
+roughness_weight: 0.001
+min_samples_leaf: 20
+max_kernel_centers: 32
+candidate_policy: "proposal signatures and input geometry; acceptance by exact training regional disagreement plus boundary energy"
+capacity_policy: "nested candidate family; retain all admissible q up to floor(log2(K)), capped at q=3"

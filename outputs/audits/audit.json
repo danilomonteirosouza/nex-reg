@@ -1,0 +1,11 @@
+{
+  "architecture": {
+    "pass": true,
+    "violations": []
+  },
+  "paper_code_mismatch": {
+    "paper_alpha": 0.01,
+    "official_script_alpha": 0.05,
+    "status": "RECORDED"
+  }
+}

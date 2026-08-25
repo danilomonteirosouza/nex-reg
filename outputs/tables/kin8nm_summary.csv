@@ -1,0 +1,9 @@
+method,depth,n,mean_remaining_sobol_disagreement,std_remaining_sobol_disagreement,mean_partition_stability
+GRANITE,0,30,100.0,0.0,1.0
+GRANITE,1,30,100.0,0.0,1.0
+GRANITE,2,30,100.0,0.0,1.0
+GRANITE,3,30,100.0,0.0,1.0
+NEX-REG,0,30,100.0,0.0,1.0
+NEX-REG,1,30,100.0,0.0,1.0
+NEX-REG,2,30,100.0,0.0,1.0
+NEX-REG,3,30,100.0,0.0,1.0

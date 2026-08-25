@@ -1,0 +1,5 @@
+paired: true
+tests: [paired_t, wilcoxon]
+effect_size: cohen_dz
+multiple_testing: holm
+note: secondary NEX-REG analysis; not claimed as original GRANITE inferential protocol

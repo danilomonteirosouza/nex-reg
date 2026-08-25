@@ -1,0 +1,9 @@
+paper_alpha: 0.01
+code_script_alpha: 0.05
+min_samples_leaf: 20
+split_candidates_per_numeric_feature: 40
+paper_code_mismatch: "Table 5 reports alpha=0.01; official benchmark shell passes alpha=0.05. Primary comparison uses paper alpha; code alpha is sensitivity."
+background_sizes:
+  gbt: [1000, 2000]
+  rf: [500, 1000]
+  mlp: [1000, 2000]

@@ -1,0 +1,3 @@
+name: mlp
+cv: {type: KFold, n_splits: 5, shuffle: true}
+scoring: neg_root_mean_squared_error

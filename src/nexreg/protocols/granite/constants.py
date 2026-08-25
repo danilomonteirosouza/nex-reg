@@ -1,0 +1,15 @@
+SEEDS=list(range(30))
+DEPTHS=[0,1,2,3]
+PAIRS=["PDP_vs_ICE","PureRisk_vs_FullRisk","PDP_vs_Mplot","PFI_vs_CFI"]
+MODELS=["gbt","mlp","rf"]
+BACKGROUND_SIZES={"gbt":(1000,2000),"rf":(500,1000),"mlp":(1000,2000)}
+PAPER_ALPHA=0.01
+CODE_ALPHA=0.05
+MIN_SAMPLES_LEAF=20
+B=40
+TABLE5={
+"PDP_vs_ICE":{"gbt":[100,30,12,4],"mlp":[100,26,10,3],"rf":[100,30,11,4]},
+"PureRisk_vs_FullRisk":{"gbt":[100,42,16,6],"mlp":[100,36,12,3],"rf":[100,41,15,4]},
+"PDP_vs_Mplot":{"gbt":[100,36,16,11],"mlp":[100,37,15,11],"rf":[100,37,18,16]},
+"PFI_vs_CFI":{"gbt":[100,26,6,3],"mlp":[100,21,9,2],"rf":[100,22,10,5]},
+}

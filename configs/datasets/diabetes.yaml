@@ -1,0 +1,2 @@
+name: diabetes
+source: sklearn.datasets.load_diabetes
